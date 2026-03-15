@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>มาง้ออออะ 🥺</title>
+
+<style>
+
+body{
+    background: linear-gradient(to bottom,#cfefff,#ffffff);
+    font-family: "Kanit", sans-serif;
+    text-align:center;
+    padding:30px;
+    overflow:hidden;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    max-width:420px;
+    margin:auto;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+img{
+    width:220px;
+    border-radius:15px;
+}
+
+button{
+    padding:10px 15px;
+    margin:6px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.ok{background:#8ed1ff;}
+.no{background:#ff9e9e;}
+.more{background:#ffd27f;}
+.extra{background:#baffc9;}
+
+.heart{
+    position:fixed;
+    color:red;
+    animation: float 3s linear infinite;
+}
+
+@keyframes float{
+    from{transform:translateY(0);}
+    to{transform:translateY(-600px);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>มาง้ออะะะะะ 🥺</h2>
+
+<img src="https://png.pngtree.com/png-clipart/20231013/original/pngtree-kitten-hold-flowers-flower-picture-image_13142707.png">
+
+<p id="text">
+หายนอยได้แล้วน้า 😭
+</p>
+
+<button class="ok" onclick="forgive()">โอเค หายก็ได้</button>
+<button class="no" onclick="angry()">ยังไม่หาย</button>
+<button class="more" onclick="more()">ง้อเพิ่ม</button>
+<button class="extra" onclick="love()">กดอันนี้ดิ</button>
+
+</div>
+
+
+<script>
+
+let step=0;
+
+function forgive(){
+    document.getElementById("text").innerHTML=
+    "เย้ หายนอยแย้ววว 🩵 ";
+    hearts();
+}
+
+function angry(){
+
+step++;
+
+if(step==1){
+text.innerHTML="โอ๋ๆ ไม่นอยแล้วได้มั้ย 🥺";
+}
+else if(step==2){
+text.innerHTML="ง้ออีกก็ได้ ";
+}
+else if(step==3){
+text.innerHTML="กดอีกก็ยังง้ออยู่ 😭";
+}
+else if(step==4){
+text.innerHTML="หายนอยเถอะน้าาา";
+}
+else{
+text.innerHTML="โอเค ง้อไม่หยุดแล้ว 😾";
+}
+
+}
+
+function more(){
+text.innerHTML="หายนอยยได้แล้วน้าาาา 🥺";
+hearts();
+}
+
+function love(){
+text.innerHTML="ดีกันนะะะ ไม่นอยแล้วนะ 💙";
+hearts();
+}
+
+function hearts(){
+
+for(let i=0;i<10;i++){
+
+let h=document.createElement("div");
+
+h.innerHTML="💙 🩵";
+
+h.className="heart";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.top="80%";
+
+document.body.appendChild(h);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
